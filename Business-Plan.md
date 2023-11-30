@@ -43,6 +43,8 @@ For the next three to five years, our plan is to maximize our connections in the
 
 The closest potential competitor would be the very well known, Khan Academy. Every student or individual struggling with an academic subject has come across Khan Academy. It is known for its free online material that ranges from math to finance and art. Using Khan Academy as a guide, CourseHub will also be a place where people can learn not only academically but also trades and other personal interests.
 
+CourseHub is very different from other companies in the field. At CourseHub we encourage learning together. To share interests with others and find a community where you can indulge in whatever topic you desire. We focus on hearing from our users and listening to their requests. It is a user based company that listens to its people.
+
 ### OKRS
 
 Improve our User Retention Score by 20%
@@ -51,10 +53,6 @@ Increase user satisfaction through monthly check-ins and surveys.
 
 Obtain 4000 organic followers within 4 months of launch.
 
-
-
-
-CourseHub is very different from other companies in the field. At CourseHub we encourage learning together. To share interests with others and find a community where you can indulge in whatever topic you desire. We focus on hearing from our users and listening to their requests. It is a user based company that listens to its people.
 
 ## Slogan
 
