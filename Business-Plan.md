@@ -29,8 +29,6 @@ Being able to link accounts with other platforms gives CourseHub more exposure a
 
 ## Team
 
-![noor](https://drive.google.com/file/d/127UEPntsTqnGontf5JV8f6ZNFcxeMrbM/view?usp=drive_link)
-
 Noor Ashfaq - Noor is a computer science major at Cal State East Bay with an associates degree who is currently pursuing her bachelor's degree with the intention of also obtaining a master’s degree. Noor is the one of the three founders of CourseHub who specializes in team management and leadership. With a proficient background in C++, Noor is dedicated to using her skills in a way that will benefit the technological community.
 
 Huu Thong Le (60 words or more) - 
