@@ -36,6 +36,7 @@ Noor Ashfaq - Noor is a computer science major at Cal State East Bay with an ass
 Huu Thong Le (60 words or more) - 
 
 ![](https://github.com/KuzuKohai/LearnHub/blob/main/Chandler%20Atchley.jpg)
+
 Chandler Atchley (60 words or more) - 
 
 
