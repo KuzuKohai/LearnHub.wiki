@@ -4,15 +4,15 @@ CourseHub
 
 ## Long-Term Vision Statement
 
-What are our goals?
+### What are our goals?
 
 The main goal of CourseHub is essentially a platform where people can learn anything they want. We plan to have a plethora of categories that users can choose from and not only will they learn new things but they can learn new things with their friends and family. Not only can they learn new things but they can also request a certain topic to be covered. With professional educators sharing knowledge in their respective field, users will have a free method of learning whatever their heart desires.
 
-Where did your idea come from?
+### Where did your idea come from?
 
 The idea of CourseHub originated from a time when one of our founders had trouble researching a very specific topic. With no luck in finding what they wanted, they came up with the idea of a user interest based startup. Therefore CourseHub was born. Built and expanded upon with user’s specific requests, CourseHub is versatile and ever changing with its constant updates and growth.
 
-What are the purpose, values, and mission? 
+### What are the purpose, values, and mission? 
 
 What is the mission of CourseHub? The mission of CourseHub is not only to educate but also to be a space where people come together and find similar interests. 
 
@@ -43,9 +43,11 @@ For the next three to five years, our plan is to maximize our connections in the
 
 The closest potential competitor would be the very well known, Khan Academy. Every student or individual struggling with an academic subject has come across Khan Academy. It is known for its free online material that ranges from math to finance and art. Using Khan Academy as a guide, CourseHub will also be a place where people can learn not only academically but also trades and other personal interests.
 
-OKR 1: Improve our User Retention Score by 20%
-OKR 2: Increase user satisfaction through monthly check-ins and surveys.
-OKR 3: Obtain 4000 organic followers within 4 months of launch.
+### OKRS
+
+Improve our User Retention Score by 20%
+Increase user satisfaction through monthly check-ins and surveys.
+Obtain 4000 organic followers within 4 months of launch.
 
 CourseHub is very different from other companies in the field. At CourseHub we encourage learning together. To share interests with others and find a community where you can indulge in whatever topic you desire. We focus on hearing from our users and listening to their requests. It is a user based company that listens to its people.
 
