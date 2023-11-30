@@ -6,6 +6,6 @@ Here are some links to get started:
 * [Business Plan](https://github.com/KuzuKohai/CS230_Group8/wiki/Business-Plan)
 * [Cultural Policy](https://github.com/KuzuKohai/CS230_Group8/wiki/Cultural-Policy)
 * [Ethics Policy](https://github.com/KuzuKohai/CS230_Group8/wiki/Ethics-Policy)
-* Experimentation
+* [Experimentation](https://github.com/KuzuKohai/CS230_Group8/wiki/Experimentation)
 
  
