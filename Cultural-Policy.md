@@ -22,4 +22,5 @@ On the other hand, complacency and stagnation are our greatest fears. Keeping up
 ## Summary
 
 Inclusivity, Integrity, Innovation, Growth.
+
 LearnHub's culture is embodied in this succinct summary - fostering personal and professional development, maintaining ethical standards, and embracing diversity.
