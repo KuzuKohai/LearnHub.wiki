@@ -3,7 +3,7 @@ Welcome to LearnHub Wiki!
 We invite you to learn more about us!
 Here are some links to get started:
 
-* 
+* [Business Plan](https://github.com/KuzuKohai/CS230_Group8/wiki/Business-Plan)
 * Cultural Policy
 * Ethics Policy
 * Experimentation
