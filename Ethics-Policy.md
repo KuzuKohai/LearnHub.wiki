@@ -18,9 +18,12 @@ This means that, in addition to our improvements in our education quality, we ar
 
 ## Board of Ethics
 
-Tim Berners-Lee: As the inventor of the World Wide Web, Berners-Lee has been a vocal advocate for the open web, user data rights, and ethical web standards. His focus on user control over their data and the importance of an open and accessible internet inspires CourseHub's commitment to user data ownership, quality education standards, and an inclusive, safe learning environment.
+### Tim Berners-Lee: 
+As the inventor of the World Wide Web, Berners-Lee has been a vocal advocate for the open web, user data rights, and ethical web standards. His focus on user control over their data and the importance of an open and accessible internet inspires CourseHub's commitment to user data ownership, quality education standards, and an inclusive, safe learning environment.
 
-Fei-Fei Li: A renowned AI researcher and advocate for ethical AI, Li co-founded AI4ALL, an organization dedicated to promoting diversity and inclusion in artificial intelligence. Her work emphasizes the responsible and ethical use of AI in education and other fields, aligning with CourseHub's values of promoting an inclusive learning space and adhering to high educational standards, as well as making safe use of AI technology to make learning efficient.
+### Fei-Fei Li: 
+A renowned AI researcher and advocate for ethical AI, Li co-founded AI4ALL, an organization dedicated to promoting diversity and inclusion in artificial intelligence. Her work emphasizes the responsible and ethical use of AI in education and other fields, aligning with CourseHub's values of promoting an inclusive learning space and adhering to high educational standards, as well as making safe use of AI technology to make learning efficient.
 
-Mitchell Baker: As the CEO of Mozilla Foundation, Baker has been instrumental in advocating for internet health, including privacy, openness, and accessibility. Like Li and Bernes-Lee, her commitment to these principles matches CourseHub's ethos of making education accessible, respecting user data, and ensuring a quality and safe online learning environment.
+### Mitchell Baker: 
+As the CEO of Mozilla Foundation, Baker has been instrumental in advocating for internet health, including privacy, openness, and accessibility. Like Li and Bernes-Lee, her commitment to these principles matches CourseHub's ethos of making education accessible, respecting user data, and ensuring a quality and safe online learning environment.
 
