@@ -51,6 +51,7 @@ Increase user satisfaction through monthly check-ins and surveys.
 
 Obtain 4000 organic followers within 4 months of launch.
 
+
 CourseHub is very different from other companies in the field. At CourseHub we encourage learning together. To share interests with others and find a community where you can indulge in whatever topic you desire. We focus on hearing from our users and listening to their requests. It is a user based company that listens to its people.
 
 ## Slogan
