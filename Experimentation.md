@@ -1,6 +1,6 @@
 ### 1. Improve our User Retention Score by 20%
 
-Homepage optimization is a critical aspect of enhancing user engagement and retention while on our website. Through strategic experimentation, one can refine various elements to create an impactful first impression. This involves testing different section layouts, prioritizing content based on user preferences, and implementing personalization features. By experimenting with colors, text, and placement helps guide users towards key actions. 
+Homepage optimization is a critical aspect of enhancing user engagement and retention while on our website. Through strategic experimentation, we can refine various elements to create an impactful first impression. This involves testing different section layouts, prioritizing content based on user preferences, and implementing personalization features. By experimenting with colors, text, and placement helps guide users towards key actions. 
 
 ### 2. Increase user satisfaction through monthly check-ins and surveys
 
