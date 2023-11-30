@@ -1,16 +1,16 @@
 ## Company Name
 	
-CourseHub
+LearnHub
 
 ## Long-Term Vision Statement
 
 ### What are our goals?
 
-The main goal of CourseHub is essentially a platform where people can learn anything they want. We plan to have a plethora of categories that users can choose from and not only will they learn new things but they can learn new things with their friends and family. Not only can they learn new things but they can also request a certain topic to be covered. With professional educators sharing knowledge in their respective field, users will have a free method of learning whatever their heart desires.
+The main goal of LearnHub is essentially a platform where people can learn anything they want. We plan to have a plethora of categories that users can choose from and not only will they learn new things but they can learn new things with their friends and family. Not only can they learn new things but they can also request a certain topic to be covered. With professional educators sharing knowledge in their respective field, users will have a free method of learning whatever their heart desires.
 
 ### Where did your idea come from?
 
-The idea of CourseHub originated from a time when one of our founders had trouble researching a very specific topic. With no luck in finding what they wanted, they came up with the idea of a user interest based startup. Therefore CourseHub was born. Built and expanded upon with user’s specific requests, CourseHub is versatile and ever changing with its constant updates and growth.
+The idea of LearnHub originated from a time when one of our founders had trouble researching a very specific topic. With no luck in finding what they wanted, they came up with the idea of a user interest based startup. Therefore LearnHub was born. Built and expanded upon with user’s specific requests, LearnHub is versatile and ever changing with its constant updates and growth.
 
 ### What are the purpose, values, and mission? 
 
