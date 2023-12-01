@@ -31,16 +31,15 @@ Being able to link accounts with other platforms gives LearnHub more exposure an
 
 ![](https://github.com/KuzuKohai/CS230_Group8/blob/main/Noor%20Ashfaq.jpg)
 
-Noor Ashfaq - Noor is a computer science major at Cal State East Bay with an associates degree who is currently pursuing her bachelor's degree with the intention of also obtaining a master’s degree. Noor is the one of the three founders of LearnHub who specializes in team management and leadership. With a proficient background in C++, Noor is dedicated to using her skills in a way that will benefit the technological community.
+Noor Ashfaq (CEO) - Noor is a Computer Science major at Cal State East Bay with an associates degree who is currently pursuing her bachelor's degree with the intention of also obtaining a master’s degree. Noor is the one of the three founders of LearnHub who specializes in team management and leadership. With a proficient background in C++, Noor is dedicated to using her skills in a way that will benefit the technological community.
 
 ![](https://github.com/KuzuKohai/LearnHub/blob/main/HuuThong.jpg)
 
-Huu Thong Le - Huu Thong Le is a dedicated Computer Science major at Cal East Bay, passionately pursuing a bachelor's degree. Among the founders of LearnHub, he specializes in team leadership and product deployment. With a primary focus on web development, Huu Thong is committed to creating an easily navigable website, ensuring it's user-friendly and equipped with a comprehensive range of functionalities for all users to benefit from.
+Huu Thong Le (COO) - Huu Thong Le is a dedicated Computer Science major at Cal East Bay, passionately pursuing a bachelor's degree. Among the founders of LearnHub, he specializes in team leadership and product deployment. With a primary focus on web development, Huu Thong is committed to creating an easily navigable website, ensuring it's user-friendly and equipped with a comprehensive range of functionalities for all users to benefit from.
 
 ![](https://github.com/KuzuKohai/LearnHub/blob/main/Chandler%20Atchley.jpg)
 
-Chandler Atchley (60 words or more) - 
-
+Chandler Atchley (CMO) - Chandler is Computer Science major at Cal State East Bay. With his knowledge and expertise, he serves as one of the main developers and is among the three founders of the company. He holds a key part in the decision-making process for new projects, features, or changes. This involves weighing in on technical aspects and ensuring decisions align with the company's overall vision.
 
 ## Strategy 
 
