@@ -12,7 +12,7 @@ The main goal of LearnHub is essentially a platform where people can learn anyth
 
 The idea of LearnHub originated from a time when one of our founders had trouble researching a very specific topic. With no luck in finding what they wanted, they came up with the idea of a user interest based startup. Therefore LearnHub was born. Built and expanded upon with user’s specific requests, LearnHub is versatile and ever changing with its constant updates and growth.
 
-### What are the purpose, values, and mission? 
+### Key Questions
 
 What is the mission of LearnHub? The mission of LearnHub is not only to educate but also to be a space where people come together and find similar interests. 
 
