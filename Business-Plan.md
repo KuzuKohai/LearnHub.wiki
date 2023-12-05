@@ -39,7 +39,7 @@ Huu Thong Le (COO) - Huu Thong Le is a dedicated Computer Science major at Cal E
 
 ![](https://github.com/KuzuKohai/LearnHub/blob/main/Chandler%20Atchley.jpg)
 
-Chandler Atchley (CMO) - Chandler is Computer Science major at Cal State East Bay. With his knowledge and expertise, he serves as one of the main developers and is among the three founders of the company. He holds a key part in the decision-making process for new projects, features, or changes. This involves weighing in on technical aspects and ensuring decisions align with the company's overall vision.
+Chandler Atchley (CMO) - Chandler is also a computer science major at East Bay. His interests span from industrial design and culinary science, to psychology and applying his knowledge of computers to improve business in a socially responsible way. Chandler is a co-founder of LearnHub and the chief architect of its ethics policy, as well as the head of the Board of Ethics.
 
 ## Strategy 
 
